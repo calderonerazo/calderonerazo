@@ -8,7 +8,7 @@
 
 | Project | What it shows | Try it |
 | --- | --- | --- |
-| [legal-practice-app-lexsv](https://github.com/calderonerazo/legal-practice-app-lexsv) | Practice app in development; Salvadoran court calendar and deadlines as code, 49 published tests | Case study |
+| [legal-practice-app-lexsv](https://github.com/calderonerazo/legal-practice-app-lexsv) | Practice app in development; Salvadoran court calendar and deadlines as code; 88 core tests, 49 of them published | Case study |
 | [legal-doc-assembly-kit](https://github.com/calderonerazo/legal-doc-assembly-kit) | One HTML source → branded PDF and editable Word, with fee rules built in; 21 proposals issued in 2026 | [Sample PDF](https://github.com/calderonerazo/legal-doc-assembly-kit/tree/main/salidas) |
 | [ai-authorship-reviewer](https://github.com/calderonerazo/ai-authorship-reviewer) | Reviews law papers for undisclosed AI use, with Claude, citation checks and reports | [Demo](https://calderonerazo.github.io/ai-authorship-reviewer/) |
 | [ai-use-audit-legal-coursework](https://github.com/calderonerazo/ai-use-audit-legal-coursework) | Method to evaluate AI-written legal text: evidence by strength, citations checked, Wilson intervals | Method |
