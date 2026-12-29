@@ -2,7 +2,7 @@
 
 **Lawyer (El Salvador) · Legal engineer.** I turn legal judgment into tools that work: document automation that issues real client proposals, AI agents with explicit source rules, evaluation of legal AI output against the statute, and court deadlines as tested code. I also teach Commercial Law, so I am used to explaining legal logic to people who are not lawyers.
 
-[Portfolio](https://calderonerazo.github.io) · [LinkedIn](https://www.linkedin.com/in/calderonerazo) · [Email](mailto:calderonerazoroberto@gmail.com) · Spanish (native), English (C1)
+[Portfolio](https://calderonerazo.github.io) · [LinkedIn](https://www.linkedin.com/in/calderonerazo) · [Email](mailto:calderonerazoroberto@gmail.com) · Spanish (native), English (C2 Proficient, EF SET)
 
 #### Selected projects
 
